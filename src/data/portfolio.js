@@ -1,9 +1,4 @@
-/**
- * Core profile configuration.
- * - The resume PDF is bundled at `public/resume.pdf` for direct downloads.
- * - Paste your LinkedIn profile URL in `linkedin` (or set `VITE_LINKEDIN_URL`).
- * - Optionally set `VITE_CONTACT_ENDPOINT` (e.g., Formspree/Web3Forms URL) for live form POSTs.
- */
+
 export const PROFILE = {
   name: 'Sudarshan Shelke',
   firstName: 'Sudarshan',
