@@ -23,7 +23,7 @@ export const PROFILE = {
     'https://www.linkedin.com/in/sudarshan-shelke-41493b248/',
   // Resume PDF bundled in public/resume.pdf.
   resumeUrl: '/resume.pdf',
-  contactEndpoint: import.meta.env.VITE_CONTACT_ENDPOINT?.trim() || 'https://formspree.io/f/maejaebq',
+  contactEndpoint: import.meta.env.VITE_CONTACT_ENDPOINT?.trim() || '',
   copyrightYear: 2026,
 };
 
