@@ -83,7 +83,7 @@ export function Contact() {
 
         setStatus({
           kind: 'sent',
-          message: 'Your message was submitted through the configured form endpoint. Thank you!',
+          message: 'Your message is sent. Thank you!',
         });
         setForm({ name: '', email: '', subject: '', message: '' });
       } catch {
